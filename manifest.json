@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Ariel Course Links",
+  "version": "1.0.0",
+  "description": "Adds custom course links to the Ariel UniMI favorites list",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://ariel.unimi.it/*",
+    "https://*.ariel.unimi.it/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://ariel.unimi.it/*", "https://*.ariel.unimi.it/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Ariel Course Links"
+  }
+}
